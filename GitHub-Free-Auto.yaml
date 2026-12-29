@@ -1,112 +1,55 @@
-# V3.5 自动生成 2026-12-29 15:33
+# V3.5 自动生成 2026-12-29 23:03
 mixed-port: 7897
 allow-lan: false
 mode: rule
 log-level: warning
 ipv6: false
 proxies:
-- server: 202.50.253.83
+- type: ss
+  server: 8.209.65.214
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+  name: 🇩🇪 DE-01 · 816ms
+- server: 202.50.253.74
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇮🇹 IT-01 · 792ms
-- server: 51.44.97.201
+  name: 🇮🇹 IT-01 · 1141ms
+- server: 84.75.64.238
+  port: 443
+  type: vless
+  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
+  udp: true
+  tls: true
+  servername: ad9b92x.pl4.fernpath.top
+  reality-opts:
+    public-key: U4KImCJ38rfcb5KnL4dTGstVuAtXcfek2SoMUn6mmyU
+    short-id: dfc038354e83b80e
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /ae6ebfd243fc
+    host: ad9b92x.pl4.fernpath.top
+    mode: auto
+  name: 🇳🇱 NL-01 · 1220ms
+- server: 47.245.174.67
   port: 443
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-  name: 🇫🇷 FR-01 · 924ms
-- server: imaginary-warren.video-streams.org
-  port: 443
-  type: vless
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  udp: true
-  tls: true
-  servername: imaginary-warren.video-streams.org
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: imaginary-warren.video-streams.org
-  name: 🌐 其他-01 · 1095ms
-- type: vless
-  server: 3.34.94.109
-  port: 443
-  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  network: tcp
-  tls: true
-  udp: true
-  flow: xtls-rprx-vision
-  servername: awp-viewer.dtsolution.io
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE
-    short-id: e04a526b0b09c765
-    support-x25519mlkem768: true
-  name: 🇰🇷 KR-01 · 1022ms
-- server: 179.253.95.160
-  port: 2053
-  type: vless
-  uuid: 803f82ac-82e6-46e1-9eec-845324aa63c6
-  tls: true
-  servername: streamlive.portal-guard.com
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /assets/stream-7e92c4/
-    host: streamlive.portal-guard.com
-    mode: auto
-  udp: true
-  name: 🇺🇸 US-01 · 1134ms
-- server: 164.37.224.249
-  port: 443
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
-  reality-opts:
-    public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
-    short-id: f72d4a2c7cbbacb1
-  servername: 80cb66x.nl13.h1clayd.click
-  client-fingerprint: qq
-  network: xhttp
-  xhttp-opts:
-    path: /d610f026b146
-    host: 80cb66x.nl13.h1clayd.click
-    mode: auto
-  udp: true
-  name: 🇳🇱 NL-01 · 1285ms
-- type: ss
-  server: 107.174.178.50
-  port: 10096
-  cipher: aes-128-gcm
-  password: 2yrluw3qujNlCqkONK8lACGf
-  name: 🇺🇸 US-02 · 1304ms
-- server: 51.158.203.6
-  port: 9149
-  type: vless
-  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: estwl.nl
-  reality-opts:
-    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
-    short-id: 8c01e365
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: tcp
-  name: 🇳🇱 NL-02 · 1091ms
-- server: grs3.camellora1.ir
+  name: 🇩🇪 DE-02 · 1090ms
+- server: grs2.camellora1.ir
   port: 80
   type: vless
   uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-  udp: true
   tls: false
   encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
-  servername: tgju.org
   network: http
   http-opts:
     method: GET
@@ -115,170 +58,141 @@ proxies:
     headers:
       Host:
       - tgju.org
-  name: 🌐 其他-02 · 1230ms
-- server: prem-n1.go-cdn.dev
-  port: 34038
-  type: vless
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0289
-  tls: true
-  flow: xtls-rprx-vision
-  servername: prem.pythoncdn.com
-  client-fingerprint: chrome
-  network: tcp
   udp: true
-  name: 🌐 其他-03 · 1252ms
-- server: 150.251.112.146
+  name: 🌐 其他-01 · 1280ms
+- server: 202.50.253.56
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: 🇮🇹 IT-02 · 1070ms
+- server: 52.84.150.167
   port: 443
   type: vless
-  uuid: 347d0b73-dbe3-4a65-b117-3313f7f9c6a2
+  uuid: 65e817bd-d972-489d-865c-1a165dee79df
   udp: true
   tls: true
-  flow: xtls-rprx-vision
-  servername: pl1.googleservices.ru
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-    short-id: 3fa8c61d95b2704e
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: tcp
-  name: 🇵🇱 PL-01 · 1251ms
-- server: 13.141.36.33
-  port: 443
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
-  reality-opts:
-    public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
-    short-id: f72d4a2c7cbbacb1
-  servername: 80cb66x.nl13.h1clayd.click
+  servername: sh.zyrpaketsalam.online
   client-fingerprint: chrome
   network: xhttp
   xhttp-opts:
-    path: /d610f026b146
-    host: 80cb66x.nl13.h1clayd.click
-    mode: auto
-  udp: true
-  name: 🇳🇱 NL-03 · 1424ms
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: eDY1YyoxhNWwBG3upVuAGL0XbaJTrRId_ZVktZDDfT4
-    short-id: a1b2c3d4e5f6
-  server: 129.101.124.132
-  servername: pro.fizdoc.ru
-  tls: true
+    path: /api/sync/v3
+    host: sh.zyrpaketsalam.online
+    mode: packet-up
+  name: 🌐 其他-02 · 1469ms
+- server: 185.230.137.214
+  port: 2083
   type: vless
+  uuid: 480d23c1-1b3e-4682-a089-795fe54735c5
   udp: true
-  uuid: 8e8aed49-cd8c-4673-9673-28f274a1f861
-  xudp: true
-  name: 🇺🇸 US-03 · 1216ms
+  tls: true
+  encryption: mlkem768x25519plus.native.0rtt.F0VW2GWzPOSqexaz4epCnIcc1q41EDnzC7lBCHmwUkU
+  servername: ai.android
+  reality-opts:
+    public-key: Kyu80GD8O-ufXwnyOARz9TO2Xv6wIQXTOMUz3pHy4F8
+    short-id: a11be574aa
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 🇩🇪 DE-03 · 1392ms
 - type: ss
   server: 47.87.178.171
   port: 443
   password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
   cipher: 2022-blake3-chacha20-poly1305
   udp: true
-  name: 🇩🇪 DE-01 · 1334ms
-- type: ss
-  server: 3.34.94.109
-  port: 8443
-  cipher: chacha20-ietf-poly1305
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  udp: true
-  name: 🇰🇷 KR-02 · 1350ms
-- server: joyfuller-altruists.quick-cdn.net
+  name: 🇩🇪 DE-04 · 1552ms
+- server: zhenti.zalize.com
   port: 443
   type: vless
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  uuid: 97ff65fa-ce80-42ed-b546-1514829c4ce1
   udp: true
   tls: true
-  servername: joyfuller-altruists.quick-cdn.net
-  client-fingerprint: chrome
+  encryption: mlkem768x25519plus.native.0rtt.L5jXw-7wN-AfP8yL2ZAcXrjC-ExaHJuPnOB6Q2p6BTg
+  servername: ded1.ircdn.lat
+  client-fingerprint: firefox
   network: ws
   ws-opts:
-    path: /ws
+    path: /30262/api
     headers:
-      Host: joyfuller-altruists.quick-cdn.net
-  name: 🌐 其他-04 · 1346ms
-- client-fingerprint: firefox
+      Host: ded1.ircdn.lat
+    v2ray-http-upgrade: true
+    v2ray-http-upgrade-fast-open: true
+  name: 🌐 其他-03 · 2118ms
+- server: 85.190.233.247
+  port: 443
+  type: vless
+  uuid: 84bee45a-6ccc-446b-8bf1-65cbc04bbe77
+  udp: true
+  tls: true
+  servername: mongodb.com
+  reality-opts:
+    public-key: sXkN3GZh4w2kdsiTrskKEqvZw-CfSIv8M6XHKBzbYj8
+    short-id: 3c139a393c813a
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /e@SoonTeam
+    host: www.speedtest.net
+    mode: auto
+  name: 🇩🇪 DE-05 · 2158ms
+- alpn:
+  - h2
+  client-fingerprint: firefox
   encryption: none
   network: xhttp
-  port: 2053
-  server: 179.253.95.172
-  servername: streamlive.portal-guard.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: f1e1ac72-7611-4438-acd3-e33454773620
-  xhttp-opts:
-    host: streamlive.portal-guard.com
-    mode: auto
-    path: /assets/stream-7e92c4/
-  xudp: true
-  name: 🇺🇸 US-04 · 1358ms
-- server: 134.17.14.102
+  packet-encoding: xudp
   port: 443
-  type: vless
-  uuid: 8d562809-fcba-4612-a8bb-e5e008c36112
-  udp: true
-  tls: true
+  server: 134.17.14.102
   servername: byw-3.avito.business
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /api/v2/upload/8a3f1c5be24d2854
-    host: byw-3.avito.business
-    mode: stream-one
-    no-grpc-header: false
-  name: 🇧🇾 BY-01 · 1528ms
-- server: 35.180.134.33
-  port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  udp: true
-  name: 🇫🇷 FR-02 · 1538ms
-- type: vless
-  server: imaginary-warren.video-streams.org
-  port: 443
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  udp: true
-  network: ws
   tls: true
-  servername: imaginary-warren.video-streams.org
+  type: vless
+  udp: true
+  uuid: 8d562809-fcba-4612-a8bb-e5e008c36112
+  xhttp-opts:
+    mode: stream-one
+    path: /api/v2/upload/8a3f1c5be24d2854
+    reuse-settings:
+      h-keep-alive-period: 45
+      h-max-request-times: 1200-1800
+      h-max-reusable-secs: 3600-6000
+      max-connections: '2'
+  xudp: true
+  name: 🇧🇾 BY-01 · 2362ms
+- server: 62.146.230.40
+  port: 443
+  type: vless
+  uuid: e36f1245-150f-41bb-a3ec-01c662c98994
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.ubuntu.com
+  reality-opts:
+    public-key: XZVFWDs8_LVsmAsqRQxosqasifEKa7ckuc_7V6r9kkU
+    short-id: 3da6a1221cab7b2f
+    support-x25519mlkem768: true
   client-fingerprint: chrome
-  ws-opts:
-    path: /ws
-    headers:
-      Host: imaginary-warren.video-streams.org
-  name: 🌐 其他-05 · 1644ms
+  network: tcp
+  name: 🇺🇸 US-01 · 2754ms
 proxy-groups:
 - name: AUTO
   type: url-test
   proxies: &id001
-  - 🇮🇹 IT-01 · 792ms
-  - 🇫🇷 FR-01 · 924ms
-  - 🌐 其他-01 · 1095ms
-  - 🇰🇷 KR-01 · 1022ms
-  - 🇺🇸 US-01 · 1134ms
-  - 🇳🇱 NL-01 · 1285ms
-  - 🇺🇸 US-02 · 1304ms
-  - 🇳🇱 NL-02 · 1091ms
-  - 🌐 其他-02 · 1230ms
-  - 🌐 其他-03 · 1252ms
-  - 🇵🇱 PL-01 · 1251ms
-  - 🇳🇱 NL-03 · 1424ms
-  - 🇺🇸 US-03 · 1216ms
-  - 🇩🇪 DE-01 · 1334ms
-  - 🇰🇷 KR-02 · 1350ms
-  - 🌐 其他-04 · 1346ms
-  - 🇺🇸 US-04 · 1358ms
-  - 🇧🇾 BY-01 · 1528ms
-  - 🇫🇷 FR-02 · 1538ms
-  - 🌐 其他-05 · 1644ms
+  - 🇩🇪 DE-01 · 816ms
+  - 🇮🇹 IT-01 · 1141ms
+  - 🇳🇱 NL-01 · 1220ms
+  - 🇩🇪 DE-02 · 1090ms
+  - 🌐 其他-01 · 1280ms
+  - 🇮🇹 IT-02 · 1070ms
+  - 🌐 其他-02 · 1469ms
+  - 🇩🇪 DE-03 · 1392ms
+  - 🇩🇪 DE-04 · 1552ms
+  - 🌐 其他-03 · 2118ms
+  - 🇩🇪 DE-05 · 2158ms
+  - 🇧🇾 BY-01 · 2362ms
+  - 🇺🇸 US-01 · 2754ms
   url: https://www.gstatic.com/generate_204
   interval: 120
   tolerance: 40
@@ -287,88 +201,62 @@ proxy-groups:
   proxies: *id001
   url: https://www.gstatic.com/generate_204
   interval: 300
-- name: 🇮🇹 意大利
-  type: select
-  proxies:
-  - 🇮🇹 IT-01 · 792ms
-- name: 🇫🇷 法国
-  type: select
-  proxies:
-  - 🇫🇷 FR-01 · 924ms
-  - 🇫🇷 FR-02 · 1538ms
-- name: 🌐 其他
-  type: select
-  proxies:
-  - 🌐 其他-01 · 1095ms
-  - 🌐 其他-02 · 1230ms
-  - 🌐 其他-03 · 1252ms
-  - 🌐 其他-04 · 1346ms
-  - 🌐 其他-05 · 1644ms
-- name: 🇰🇷 韩国
-  type: select
-  proxies:
-  - 🇰🇷 KR-01 · 1022ms
-  - 🇰🇷 KR-02 · 1350ms
-- name: 🇺🇸 美国
-  type: select
-  proxies:
-  - 🇺🇸 US-01 · 1134ms
-  - 🇺🇸 US-02 · 1304ms
-  - 🇺🇸 US-03 · 1216ms
-  - 🇺🇸 US-04 · 1358ms
-- name: 🇳🇱 荷兰
-  type: select
-  proxies:
-  - 🇳🇱 NL-01 · 1285ms
-  - 🇳🇱 NL-02 · 1091ms
-  - 🇳🇱 NL-03 · 1424ms
-- name: 🇵🇱 波兰
-  type: select
-  proxies:
-  - 🇵🇱 PL-01 · 1251ms
 - name: 🇩🇪 德国
   type: select
   proxies:
-  - 🇩🇪 DE-01 · 1334ms
+  - 🇩🇪 DE-01 · 816ms
+  - 🇩🇪 DE-02 · 1090ms
+  - 🇩🇪 DE-03 · 1392ms
+  - 🇩🇪 DE-04 · 1552ms
+  - 🇩🇪 DE-05 · 2158ms
+- name: 🇮🇹 意大利
+  type: select
+  proxies:
+  - 🇮🇹 IT-01 · 1141ms
+  - 🇮🇹 IT-02 · 1070ms
+- name: 🇳🇱 荷兰
+  type: select
+  proxies:
+  - 🇳🇱 NL-01 · 1220ms
+- name: 🌐 其他
+  type: select
+  proxies:
+  - 🌐 其他-01 · 1280ms
+  - 🌐 其他-02 · 1469ms
+  - 🌐 其他-03 · 2118ms
 - name: 🇧🇾 白俄罗斯
   type: select
   proxies:
-  - 🇧🇾 BY-01 · 1528ms
+  - 🇧🇾 BY-01 · 2362ms
+- name: 🇺🇸 美国
+  type: select
+  proxies:
+  - 🇺🇸 US-01 · 2754ms
 - name: PROXY
   type: select
   proxies:
   - AUTO
   - FALLBACK
   - DIRECT
-  - 🇮🇹 意大利
-  - 🇫🇷 法国
-  - 🌐 其他
-  - 🇰🇷 韩国
-  - 🇺🇸 美国
-  - 🇳🇱 荷兰
-  - 🇵🇱 波兰
   - 🇩🇪 德国
+  - 🇮🇹 意大利
+  - 🇳🇱 荷兰
+  - 🌐 其他
   - 🇧🇾 白俄罗斯
-  - 🇮🇹 IT-01 · 792ms
-  - 🇫🇷 FR-01 · 924ms
-  - 🌐 其他-01 · 1095ms
-  - 🇰🇷 KR-01 · 1022ms
-  - 🇺🇸 US-01 · 1134ms
-  - 🇳🇱 NL-01 · 1285ms
-  - 🇺🇸 US-02 · 1304ms
-  - 🇳🇱 NL-02 · 1091ms
-  - 🌐 其他-02 · 1230ms
-  - 🌐 其他-03 · 1252ms
-  - 🇵🇱 PL-01 · 1251ms
-  - 🇳🇱 NL-03 · 1424ms
-  - 🇺🇸 US-03 · 1216ms
-  - 🇩🇪 DE-01 · 1334ms
-  - 🇰🇷 KR-02 · 1350ms
-  - 🌐 其他-04 · 1346ms
-  - 🇺🇸 US-04 · 1358ms
-  - 🇧🇾 BY-01 · 1528ms
-  - 🇫🇷 FR-02 · 1538ms
-  - 🌐 其他-05 · 1644ms
+  - 🇺🇸 美国
+  - 🇩🇪 DE-01 · 816ms
+  - 🇮🇹 IT-01 · 1141ms
+  - 🇳🇱 NL-01 · 1220ms
+  - 🇩🇪 DE-02 · 1090ms
+  - 🌐 其他-01 · 1280ms
+  - 🇮🇹 IT-02 · 1070ms
+  - 🌐 其他-02 · 1469ms
+  - 🇩🇪 DE-03 · 1392ms
+  - 🇩🇪 DE-04 · 1552ms
+  - 🌐 其他-03 · 2118ms
+  - 🇩🇪 DE-05 · 2158ms
+  - 🇧🇾 BY-01 · 2362ms
+  - 🇺🇸 US-01 · 2754ms
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
