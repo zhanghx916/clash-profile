@@ -1,0 +1,390 @@
+# V3.5 自动生成 2026-12-29 14:03
+mixed-port: 7897
+allow-lan: false
+mode: rule
+log-level: warning
+ipv6: false
+proxies:
+- server: 35.180.134.33
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  udp: true
+  name: 🇫🇷 FR-01 · 598ms
+- server: 51.44.97.201
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  udp: true
+  name: 🇫🇷 FR-02 · 650ms
+- server: grs3.camellora1.ir
+  port: 80
+  type: vless
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+  udp: true
+  tls: false
+  encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
+  servername: tgju.org
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /api/v1/stream
+    headers:
+      Host:
+      - tgju.org
+  name: 🇩🇪 DE-01 · 746ms
+- server: 164.37.224.249
+  port: 443
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  reality-opts:
+    public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
+    short-id: f72d4a2c7cbbacb1
+  servername: 80cb66x.nl13.h1clayd.click
+  client-fingerprint: qq
+  network: xhttp
+  xhttp-opts:
+    path: /d610f026b146
+    host: 80cb66x.nl13.h1clayd.click
+    mode: auto
+  udp: true
+  name: 🇳🇱 NL-01 · 858ms
+- server: de2.lalibobi.online
+  port: 443
+  type: vless
+  uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: rheinmode.rtxownerez.com
+  reality-opts:
+    public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
+    short-id: 569eb4ca6edbd45f
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 🇦🇹 AT-01 · 981ms
+- server: 8.211.49.18
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+  name: 🇩🇪 DE-02 · 796ms
+- server: 134.17.14.102
+  port: 443
+  type: vless
+  uuid: 8d562809-fcba-4612-a8bb-e5e008c36112
+  udp: true
+  tls: true
+  servername: byw-3.avito.business
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /api/v2/upload/8a3f1c5be24d2854
+    host: byw-3.avito.business
+    mode: stream-one
+    no-grpc-header: false
+  name: 🇧🇾 BY-01 · 1058ms
+- server: de2.lalibobi.online
+  port: 443
+  type: vless
+  uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
+    short-id: 569eb4ca6edbd45f
+  servername: rheinmode.rtxownerez.com
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+  name: 🇦🇹 AT-02 · 1069ms
+- server: grs3.camellora1.ir
+  port: 80
+  type: vless
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+  tls: false
+  encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /api/v1/stream
+    headers:
+      Host:
+      - tgju.org
+  udp: true
+  name: 🇩🇪 DE-03 · 1068ms
+- server: 3.10.139.148
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  udp: true
+  name: 🇬🇧 GB-01 · 1089ms
+- type: vless
+  server: sparkling-gadabout.quick-cdn.net
+  port: 443
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  udp: true
+  tls: true
+  servername: sparkling-gadabout.quick-cdn.net
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: sparkling-gadabout.quick-cdn.net
+  name: 🌐 其他-01 · 1126ms
+- server: 179.253.95.188
+  port: 2053
+  type: vless
+  uuid: d78cfeb8-5286-4d0e-8fa8-96c0bd173a24
+  tls: true
+  alpn:
+  - h2
+  servername: streamlive.portal-guard.com
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /assets/stream-7e92c4/
+    host: streamlive.portal-guard.com
+    mode: auto
+  udp: true
+  name: 🇺🇸 US-01 · 1108ms
+- server: 95.181.173.109
+  port: 443
+  type: vless
+  uuid: 9a0080f8-1ee8-4dac-2cbd-7e9e0441a5bd
+  tls: true
+  reality-opts:
+    public-key: OoZvP3VRjc4o8yxMoFszHNQ9nc5g6cjPmUSDAPcIZn4
+    short-id: 32393ff7e17c071e
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /manifest/app
+    host: cloudflare.com
+  udp: true
+  name: 🇺🇸 US-02 · 1118ms
+- server: netherlands.vpnserverhub.com
+  port: 443
+  type: vless
+  uuid: 38df4d1b-4eca-4b7f-b69d-92b9a95403d7
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: yahoo.com
+  reality-opts:
+    public-key: y8-hfUvs9-MScp_tjMFi5LKuULGmnodHbI5Q_sTk_A0
+    short-id: ''
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 🇫🇷 FR-03 · 1118ms
+- type: vless
+  server: 132.243.65.220
+  port: 8443
+  udp: true
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  packet-encoding: none
+  tls: true
+  servername: ee3.relayhub.icu
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  network: xhttp
+  xhttp-opts:
+    path: /connect
+    mode: packet-up
+  name: 🇪🇪 EE-01 · 1222ms
+- type: vless
+  server: 79.182.39.16
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  network: grpc
+  tls: true
+  servername: 15b171g.nl7.h1clayd.click
+  reality-opts:
+    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+    short-id: 50a749f0eccb628c
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 5b79e8a94241
+  name: 🇳🇱 NL-02 · 1114ms
+- type: ss
+  server: 47.87.178.171
+  port: 443
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  cipher: 2022-blake3-chacha20-poly1305
+  udp: true
+  name: 🇩🇪 DE-04 · 1286ms
+- server: 51.158.203.6
+  port: 9149
+  type: vless
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: estwl.nl
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 🇳🇱 NL-03 · 1292ms
+- type: vless
+  server: sparkling-gadabout.quick-cdn.net
+  port: 443
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  network: ws
+  tls: true
+  servername: sparkling-gadabout.quick-cdn.net
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws
+    headers:
+      Host: sparkling-gadabout.quick-cdn.net
+  name: 🌐 其他-02 · 1342ms
+- type: vless
+  server: piracy-android.video-streams.org
+  port: 443
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  udp: true
+  network: ws
+  tls: true
+  servername: piracy-android.video-streams.org
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws
+    headers:
+      Host: piracy-android.video-streams.org
+  name: 🌐 其他-03 · 1304ms
+proxy-groups:
+- name: AUTO
+  type: url-test
+  proxies: &id001
+  - 🇫🇷 FR-01 · 598ms
+  - 🇫🇷 FR-02 · 650ms
+  - 🇩🇪 DE-01 · 746ms
+  - 🇳🇱 NL-01 · 858ms
+  - 🇦🇹 AT-01 · 981ms
+  - 🇩🇪 DE-02 · 796ms
+  - 🇧🇾 BY-01 · 1058ms
+  - 🇦🇹 AT-02 · 1069ms
+  - 🇩🇪 DE-03 · 1068ms
+  - 🇬🇧 GB-01 · 1089ms
+  - 🌐 其他-01 · 1126ms
+  - 🇺🇸 US-01 · 1108ms
+  - 🇺🇸 US-02 · 1118ms
+  - 🇫🇷 FR-03 · 1118ms
+  - 🇪🇪 EE-01 · 1222ms
+  - 🇳🇱 NL-02 · 1114ms
+  - 🇩🇪 DE-04 · 1286ms
+  - 🇳🇱 NL-03 · 1292ms
+  - 🌐 其他-02 · 1342ms
+  - 🌐 其他-03 · 1304ms
+  url: https://www.gstatic.com/generate_204
+  interval: 120
+  tolerance: 40
+- name: FALLBACK
+  type: fallback
+  proxies: *id001
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+- name: 🇫🇷 法国
+  type: select
+  proxies:
+  - 🇫🇷 FR-01 · 598ms
+  - 🇫🇷 FR-02 · 650ms
+  - 🇫🇷 FR-03 · 1118ms
+- name: 🇩🇪 德国
+  type: select
+  proxies:
+  - 🇩🇪 DE-01 · 746ms
+  - 🇩🇪 DE-02 · 796ms
+  - 🇩🇪 DE-03 · 1068ms
+  - 🇩🇪 DE-04 · 1286ms
+- name: 🇳🇱 荷兰
+  type: select
+  proxies:
+  - 🇳🇱 NL-01 · 858ms
+  - 🇳🇱 NL-02 · 1114ms
+  - 🇳🇱 NL-03 · 1292ms
+- name: 🇦🇹 奥地利
+  type: select
+  proxies:
+  - 🇦🇹 AT-01 · 981ms
+  - 🇦🇹 AT-02 · 1069ms
+- name: 🇧🇾 白俄罗斯
+  type: select
+  proxies:
+  - 🇧🇾 BY-01 · 1058ms
+- name: 🇬🇧 英国
+  type: select
+  proxies:
+  - 🇬🇧 GB-01 · 1089ms
+- name: 🌐 其他
+  type: select
+  proxies:
+  - 🌐 其他-01 · 1126ms
+  - 🌐 其他-02 · 1342ms
+  - 🌐 其他-03 · 1304ms
+- name: 🇺🇸 美国
+  type: select
+  proxies:
+  - 🇺🇸 US-01 · 1108ms
+  - 🇺🇸 US-02 · 1118ms
+- name: 🇪🇪 爱沙尼亚
+  type: select
+  proxies:
+  - 🇪🇪 EE-01 · 1222ms
+- name: PROXY
+  type: select
+  proxies:
+  - AUTO
+  - FALLBACK
+  - DIRECT
+  - 🇫🇷 法国
+  - 🇩🇪 德国
+  - 🇳🇱 荷兰
+  - 🇦🇹 奥地利
+  - 🇧🇾 白俄罗斯
+  - 🇬🇧 英国
+  - 🌐 其他
+  - 🇺🇸 美国
+  - 🇪🇪 爱沙尼亚
+  - 🇫🇷 FR-01 · 598ms
+  - 🇫🇷 FR-02 · 650ms
+  - 🇩🇪 DE-01 · 746ms
+  - 🇳🇱 NL-01 · 858ms
+  - 🇦🇹 AT-01 · 981ms
+  - 🇩🇪 DE-02 · 796ms
+  - 🇧🇾 BY-01 · 1058ms
+  - 🇦🇹 AT-02 · 1069ms
+  - 🇩🇪 DE-03 · 1068ms
+  - 🇬🇧 GB-01 · 1089ms
+  - 🌐 其他-01 · 1126ms
+  - 🇺🇸 US-01 · 1108ms
+  - 🇺🇸 US-02 · 1118ms
+  - 🇫🇷 FR-03 · 1118ms
+  - 🇪🇪 EE-01 · 1222ms
+  - 🇳🇱 NL-02 · 1114ms
+  - 🇩🇪 DE-04 · 1286ms
+  - 🇳🇱 NL-03 · 1292ms
+  - 🌐 其他-02 · 1342ms
+  - 🌐 其他-03 · 1304ms
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- DOMAIN-SUFFIX,cn,DIRECT
+- GEOIP,CN,DIRECT
+- MATCH,PROXY
