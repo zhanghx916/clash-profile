@@ -1,57 +1,32 @@
-# V3.5 自动生成 2026-12-30 11:01
+# V3.5 自动生成 2026-12-31 08:16
 mixed-port: 7897
 allow-lan: false
 mode: rule
 log-level: warning
 ipv6: false
 proxies:
-- server: 3.252.250.91
-  port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: baBXuW0Z8T38K2Hk7a8LV5kVNX2Shpgqo5mUFJ3bFa4=
-  udp: true
-  name: 🇮🇪 IE-01 · 666ms
 - type: ss
-  server: a-3f5364904830.cuivert.ir
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
-  name: 🇩🇪 DE-01 · 606ms
-- type: ss
-  server: 34.150.88.71
-  port: 30341
-  cipher: chacha20-ietf-poly1305
-  password: '428873705822'
-  name: 🌐 其他-01 · 634ms
-- type: ss
-  server: 169.197.141.84
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: TyWIy6paiFUX
-  udp: true
-  name: 🇺🇸 US-01 · 726ms
-- type: ss
-  server: 202.50.253.56
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇮🇹 IT-01 · 854ms
-- server: 47.87.184.48
-  port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  udp: true
-  name: 🇩🇪 DE-02 · 718ms
-- type: ss
-  server: 43.201.82.6
+  server: 54.169.136.221
   port: 8443
   cipher: chacha20-ietf-poly1305
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   udp: true
-  name: 🇰🇷 KR-01 · 724ms
+  name: 🇸🇬 SG-01 · 342ms
+- type: vless
+  server: 54.169.136.221
+  port: 443
+  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  network: tcp
+  tls: true
+  udp: true
+  flow: xtls-rprx-vision
+  servername: packly.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g
+    short-id: 819a87bf1651bf44
+    support-x25519mlkem768: true
+  name: 🇸🇬 SG-02 · 488ms
 - server: grs2.camellora1.ir
   port: 80
   type: vless
@@ -67,37 +42,13 @@ proxies:
       Host:
       - tgju.org
   udp: true
-  name: 🌐 其他-02 · 813ms
-- server: 178.83.46.80
-  port: 8080
-  type: vless
-  uuid: e103ec4c-8ce5-4ba4-b511-cd05008b9249
-  udp: true
-  tls: false
-  servername: newde2.setmedia.ir
-  network: http
-  http-opts:
-    method: GET
-    path:
-    - /digikala
-    headers:
-      Host:
-      - newde2.setmedia.ir
-  name: 🇩🇪 DE-03 · 785ms
-- server: 202.50.253.79
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-  udp: true
-  name: 🇮🇹 IT-02 · 976ms
+  name: 🌐 其他-01 · 689ms
+- type: ss
+  server: a-3f5364904830.cuivert.ir
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
+  name: 🇩🇪 DE-01 · 674ms
 - server: grs3.camellora1.ir
   port: 80
   type: vless
@@ -113,112 +64,280 @@ proxies:
       Host:
       - tgju.org
   udp: true
-  name: 🌐 其他-03 · 975ms
-- server: cdn.ge1.video-hub.cloud
+  name: 🌐 其他-02 · 756ms
+- type: ss
+  server: 169.197.141.84
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: TyWIy6paiFUX
+  udp: true
+  name: 🇺🇸 US-01 · 702ms
+- type: ss
+  server: 3.35.217.193
+  port: 8443
+  cipher: chacha20-ietf-poly1305
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  udp: true
+  name: 🇰🇷 KR-01 · 670ms
+- server: 130.78.31.161
   port: 443
   type: vless
-  uuid: 408c8e44-ef3e-4166-a3b1-69fbb74f99d9
+  uuid: 79413245-e238-41f3-a8e3-58f14a66e47a
   udp: true
   tls: true
-  flow: xtls-rprx-vision
-  servername: cdn.ge1.video-hub.cloud
+  servername: dl.google.com
   reality-opts:
-    public-key: xgjh4INLejIsR8DCnlOOKV9nK6fKIg1TtB5hhYfahhs
-    short-id: 81ea
+    public-key: FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4
+    short-id: ''
     support-x25519mlkem768: true
   client-fingerprint: chrome
-  network: tcp
-  name: 🌐 其他-04 · 910ms
-- server: 95.181.173.109
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+  name: 🇵🇱 PL-01 · 714ms
+- server: 13.38.35.1
   port: 443
-  type: vless
-  uuid: 9a0080f8-1ee8-4dac-2cbd-7e9e0441a5bd
-  tls: true
-  reality-opts:
-    public-key: OoZvP3VRjc4o8yxMoFszHNQ9nc5g6cjPmUSDAPcIZn4
-    short-id: 32393ff7e17c071e
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /manifest/app
-    host: cloudflare.com
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
   udp: true
-  name: 🇺🇸 US-02 · 1130ms
-- server: amberglen.hobbybroken.com
-  port: 443
-  type: vless
-  uuid: a5173bc9-af65-4f61-a534-54f752d954b7
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: amberglen.hobbybroken.com
-  reality-opts:
-    public-key: EFrNG0fJo82fl7fPUwIFe1cKTAjaIGAi3lV6KIoJDUI
-    short-id: 21cb5f8856266625
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: tcp
-  name: 🌐 其他-05 · 907ms
-- server: pl.bubahero.com
-  port: 443
-  type: vless
-  uuid: cd77623e-2363-4589-be00-6eab19ef3c6f
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: pl.aether-runet.top
-  reality-opts:
-    public-key: GmZv3anSeAeHr_cMFKr-6MPLli-nyKNatnY6P3AFK00
-    short-id: 9c2378562188c3cb
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: tcp
-  name: 🌐 其他-06 · 1025ms
-- type: vmess
-  server: 64.204.147.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: 🇩🇪 DE-04 · 1072ms
-- alpn:
-  - h2
-  client-fingerprint: firefox
+  name: 🇫🇷 FR-01 · 727ms
+- client-fingerprint: chrome
   encryption: none
   network: xhttp
   port: 443
-  server: nz.bot.nu
-  servername: nz.bot.nu
+  server: 185.132.55.139
+  sub_tag: B007-260618
   tls: true
   type: vless
   udp: true
-  uuid: 789b6cbf-9b4a-4a89-826e-f341b1b83542
+  uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426
   xhttp-opts:
-    host: nz.bot.nu
-    mode: auto
-    path: /media/stream/chunk/v2/
+    headers:
+      Accept: application/vnd.api+json,+application/json,+text/plain,+*/*
+      Accept-Language: ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7
+      Cache-Control: no-cache
+      Pragma: no-cache
+    host: 185.132.55.139
+    mode: packet-up
+    path: /api/v4/media/session/poll
     reuse-settings:
       c-max-reuse-times: 128-256
-      h-max-request-times: 600-900
-      h-max-reusable-secs: 1800-3000
-    seq-key: id
+      h-keep-alive-period: 30
+      h-max-request-times: 600-1000
+      h-max-reusable-secs: 1800-3600
+      max-concurrency: 8-16
+      max-connections: '0'
+    seq-key: offset
     seq-placement: query
-    session-key: session
-    session-length: '12'
+    session-key: media_sid
     session-placement: path
-    session-table: Base62
-    x-padding-bytes: 5-15
-    x-padding-header: api-v2
-    x-padding-key: sideKey
+    uplink-data-key: X-Playback-Token
+    uplink-data-placement: header
+    uplink-http-method: GET
+    x-padding-bytes: 48-320
+    x-padding-key: q
     x-padding-method: tokenish
     x-padding-obfs-mode: true
     x-padding-placement: query
   xudp: true
-  name: 🌐 其他-07 · 954ms
+  packet-encoding: xudp
+  servername: 185.132.55.139
+  name: 🇹🇷 TR-01 · 814ms
+- type: ss
+  server: 38.109.228.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇫🇷 FR-02 · 811ms
+- type: vless
+  server: 132.243.65.220
+  port: 8443
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  udp: true
+  tls: true
+  servername: ee3.relayhub.icu
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  network: xhttp
+  xhttp-opts:
+    path: /connect
+    host: ee3.relayhub.icu
+    mode: packet-up
+  name: 🇪🇪 EE-01 · 950ms
+- server: 82.41.162.192
+  port: 443
+  type: vless
+  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM
+    short-id: 72970fffa25bc747
+  servername: ad3b88t.se5.h1clayd.shop
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+  name: 🇬🇧 GB-01 · 838ms
+- server: 177.202.71.170
+  port: 443
+  udp: true
+  type: vless
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  flow: xtls-rprx-vision
+  tls: true
+  servername: plcdn-a1.msemse.ru
+  reality-opts:
+    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
+    short-id: 58b281371fb21d07
+  client-fingerprint: firefox
+  name: 🇵🇱 PL-02 · 864ms
+- type: vless
+  server: 3.35.217.193
+  port: 443
+  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  network: tcp
+  tls: true
+  udp: true
+  flow: xtls-rprx-vision
+  servername: bircat.8866988.xyz
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE
+    short-id: e04a526b0b09c765
+    support-x25519mlkem768: true
+  name: 🇰🇷 KR-02 · 832ms
+- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
+  http-opts:
+    headers:
+      Host:
+      - tgju.org
+    method: GET
+    path:
+    - /api/v1/stream
+  network: http
+  port: 80
+  server: grs2.camellora1.ir
+  type: vless
+  udp: true
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+  name: 🌐 其他-03 · 892ms
+- server: 177.202.71.170
+  port: 443
+  type: vless
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
+    short-id: 58b281371fb21d07
+  servername: plcdn-a1.msemse.ru
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+  name: 🇵🇱 PL-03 · 866ms
+- server: 84.21.189.167
+  port: 8443
+  type: vless
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  tls: true
+  servername: de3.relaysurf.icu
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /connect
+    mode: packet-up
+  udp: true
+  name: 🇸🇨 SC-01 · 845ms
+- server: drdrqex.omegagr.online
+  port: 8443
+  type: vless
+  uuid: 2a7a9fe2-6cb0-4b64-9700-e8bcc557a88e
+  tls: true
+  alpn:
+  - h2
+  servername: drdrqex.omegagr.online
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /orbit/23eeb53b95f6d87647c427f667c60530
+    host: drdrqex.omegagr.online
+    mode: stream-up
+  udp: true
+  name: 🌐 其他-04 · 875ms
+- server: 84.21.189.167
+  port: 8443
+  type: vless
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  udp: true
+  tls: true
+  servername: de3.relaysurf.icu
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /connect
+    host: de3.relaysurf.icu
+    mode: packet-up
+  name: 🇸🇨 SC-02 · 939ms
+- server: pnldir.connectads.ir
+  port: 2089
+  type: vless
+  uuid: 37d5517c-c793-4d5b-a0d4-52b7f0fc3d56
+  udp: true
+  tls: true
+  servername: www.apple.com
+  reality-opts:
+    public-key: W0A9iauLYjm7HQDPBG0HyAkWIZ45vZiSMKbkOhwr5xQ
+    short-id: f6a7b8c9
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 🇨🇦 CA-01 · 932ms
+- server: drdrqex.omegagr.online
+  port: 8443
+  type: vless
+  uuid: 2a7a9fe2-6cb0-4b64-9700-e8bcc557a88e
+  udp: true
+  tls: true
+  servername: drdrqex.omegagr.online
+  network: xhttp
+  xhttp-opts:
+    path: /orbit/23eeb53b95f6d87647c427f667c60530
+    host: drdrqex.omegagr.online
+    mode: stream-up
+  name: 🌐 其他-05 · 915ms
+- server: 95.155.131.160
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+  udp: true
+  name: 🇳🇱 NL-01 · 932ms
+- server: 50.7.41.145
+  port: 443
+  type: vless
+  uuid: 23364fdf-72c7-4304-6e55-7b72c3c03964
+  tls: true
+  reality-opts:
+    public-key: j25wlmu826IoiE_phKxTGbIaCAsqW6G4_MrI9zf34Hw
+    short-id: 57aab0a6af9c3f4b
+  servername: github.com
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /sitemap/main
+    host: github.com
+  udp: true
+  name: 🇳🇱 NL-02 · 943ms
 - alpn:
   - h2
   client-fingerprint: firefox
@@ -234,60 +353,111 @@ proxies:
     mode: auto
     path: /
   xudp: true
-  name: 🇸🇨 SC-01 · 1208ms
-- type: vless
-  server: 43.201.82.6
-  port: 443
-  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  network: tcp
-  tls: true
-  udp: true
-  flow: xtls-rprx-vision
-  servername: centos-mirror-ak-jp.software-image-distribution.asia
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE
-    short-id: e04a526b0b09c765
-    support-x25519mlkem768: true
-  name: 🇰🇷 KR-02 · 1082ms
-- server: media.lumenassets.top
+  name: 🇸🇨 SC-03 · 1086ms
+- server: 50.7.41.108
   port: 443
   type: vless
-  uuid: ce93f248-c943-497e-800d-670bdaf40366
-  udp: true
+  uuid: 4299cd99-9d22-4b24-a94a-70029f6e2922
   tls: true
-  servername: media.lumenassets.top
-  client-fingerprint: firefox
+  reality-opts:
+    public-key: VhHFaxj11zH_Rvuj75R-OVyPsovv3X0e0cYTraA1Pk0
+    short-id: ddcc74501e00b522
+  servername: github.com
+  client-fingerprint: chrome
   network: xhttp
   xhttp-opts:
-    path: /assets/2d7fabfa0608cc00
-    host: media.lumenassets.top
-    mode: auto
-  name: 🌐 其他-08 · 1094ms
+    path: /sitemap/main
+    host: github.com
+  udp: true
+  name: 🇳🇱 NL-03 · 965ms
+- server: pnldir.connectads.ir
+  port: 2054
+  type: vless
+  uuid: 37d5517c-c793-4d5b-a0d4-52b7f0fc3d56
+  udp: true
+  tls: true
+  servername: www.microsoft.com
+  reality-opts:
+    public-key: urYWV1N_c9XDL_B6Ji2sGJcDsOtBlTR_gsIlL5DYYVE
+    short-id: c3d4e5f6
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 🌐 其他-06 · 970ms
+- type: vmess
+  server: 202.50.253.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  name: 🇮🇹 IT-01 · 1143ms
+- server: 57.128.159.177
+  port: 443
+  type: vless
+  uuid: 0574bf4a-8d71-4eb0-898c-e0505d2bcd06
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: ZxEUAHeyhwAY6Pd_mYrDmXvLLpIWYrDreKMRoEa6A3k
+    short-id: 91caff7495c0
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 🇫🇷 FR-03 · 1004ms
+- server: 91.92.49.181
+  port: 443
+  type: vless
+  uuid: a4256f93-bffe-43e0-81ee-58139264e67f
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: pola.amanservice.online
+  reality-opts:
+    public-key: wV34mOD0QbO8o6bDTAcql6PFUWFM9TE4n3GXf9lBHD0
+    short-id: ''
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 🇵🇱 PL-04 · 1014ms
 proxy-groups:
 - name: AUTO
   type: url-test
   proxies: &id001
-  - 🇮🇪 IE-01 · 666ms
-  - 🇩🇪 DE-01 · 606ms
-  - 🌐 其他-01 · 634ms
-  - 🇺🇸 US-01 · 726ms
-  - 🇮🇹 IT-01 · 854ms
-  - 🇩🇪 DE-02 · 718ms
-  - 🇰🇷 KR-01 · 724ms
-  - 🌐 其他-02 · 813ms
-  - 🇩🇪 DE-03 · 785ms
-  - 🇮🇹 IT-02 · 976ms
-  - 🌐 其他-03 · 975ms
-  - 🌐 其他-04 · 910ms
-  - 🇺🇸 US-02 · 1130ms
-  - 🌐 其他-05 · 907ms
-  - 🌐 其他-06 · 1025ms
-  - 🇩🇪 DE-04 · 1072ms
-  - 🌐 其他-07 · 954ms
-  - 🇸🇨 SC-01 · 1208ms
-  - 🇰🇷 KR-02 · 1082ms
-  - 🌐 其他-08 · 1094ms
+  - 🇸🇬 SG-01 · 342ms
+  - 🇸🇬 SG-02 · 488ms
+  - 🌐 其他-01 · 689ms
+  - 🇩🇪 DE-01 · 674ms
+  - 🌐 其他-02 · 756ms
+  - 🇺🇸 US-01 · 702ms
+  - 🇰🇷 KR-01 · 670ms
+  - 🇵🇱 PL-01 · 714ms
+  - 🇫🇷 FR-01 · 727ms
+  - 🇹🇷 TR-01 · 814ms
+  - 🇫🇷 FR-02 · 811ms
+  - 🇪🇪 EE-01 · 950ms
+  - 🇬🇧 GB-01 · 838ms
+  - 🇵🇱 PL-02 · 864ms
+  - 🇰🇷 KR-02 · 832ms
+  - 🌐 其他-03 · 892ms
+  - 🇵🇱 PL-03 · 866ms
+  - 🇸🇨 SC-01 · 845ms
+  - 🌐 其他-04 · 875ms
+  - 🇸🇨 SC-02 · 939ms
+  - 🇨🇦 CA-01 · 932ms
+  - 🌐 其他-05 · 915ms
+  - 🇳🇱 NL-01 · 932ms
+  - 🇳🇱 NL-02 · 943ms
+  - 🇸🇨 SC-03 · 1086ms
+  - 🇳🇱 NL-03 · 965ms
+  - 🌐 其他-06 · 970ms
+  - 🇮🇹 IT-01 · 1143ms
+  - 🇫🇷 FR-03 · 1004ms
+  - 🇵🇱 PL-04 · 1014ms
   url: https://www.gstatic.com/generate_204
   interval: 120
   tolerance: 40
@@ -296,80 +466,128 @@ proxy-groups:
   proxies: *id001
   url: https://www.gstatic.com/generate_204
   interval: 300
-- name: 🇮🇪 爱尔兰
+- name: 🇸🇬 新加坡
   type: select
   proxies:
-  - 🇮🇪 IE-01 · 666ms
-- name: 🇩🇪 德国
-  type: select
-  proxies:
-  - 🇩🇪 DE-01 · 606ms
-  - 🇩🇪 DE-02 · 718ms
-  - 🇩🇪 DE-03 · 785ms
-  - 🇩🇪 DE-04 · 1072ms
+  - 🇸🇬 SG-01 · 342ms
+  - 🇸🇬 SG-02 · 488ms
 - name: 🌐 其他
   type: select
   proxies:
-  - 🌐 其他-01 · 634ms
-  - 🌐 其他-02 · 813ms
-  - 🌐 其他-03 · 975ms
-  - 🌐 其他-04 · 910ms
-  - 🌐 其他-05 · 907ms
-  - 🌐 其他-06 · 1025ms
-  - 🌐 其他-07 · 954ms
-  - 🌐 其他-08 · 1094ms
+  - 🌐 其他-01 · 689ms
+  - 🌐 其他-02 · 756ms
+  - 🌐 其他-03 · 892ms
+  - 🌐 其他-04 · 875ms
+  - 🌐 其他-05 · 915ms
+  - 🌐 其他-06 · 970ms
+- name: 🇩🇪 德国
+  type: select
+  proxies:
+  - 🇩🇪 DE-01 · 674ms
 - name: 🇺🇸 美国
   type: select
   proxies:
-  - 🇺🇸 US-01 · 726ms
-  - 🇺🇸 US-02 · 1130ms
-- name: 🇮🇹 意大利
-  type: select
-  proxies:
-  - 🇮🇹 IT-01 · 854ms
-  - 🇮🇹 IT-02 · 976ms
+  - 🇺🇸 US-01 · 702ms
 - name: 🇰🇷 韩国
   type: select
   proxies:
-  - 🇰🇷 KR-01 · 724ms
-  - 🇰🇷 KR-02 · 1082ms
+  - 🇰🇷 KR-01 · 670ms
+  - 🇰🇷 KR-02 · 832ms
+- name: 🇵🇱 波兰
+  type: select
+  proxies:
+  - 🇵🇱 PL-01 · 714ms
+  - 🇵🇱 PL-02 · 864ms
+  - 🇵🇱 PL-03 · 866ms
+  - 🇵🇱 PL-04 · 1014ms
+- name: 🇫🇷 法国
+  type: select
+  proxies:
+  - 🇫🇷 FR-01 · 727ms
+  - 🇫🇷 FR-02 · 811ms
+  - 🇫🇷 FR-03 · 1004ms
+- name: 🇹🇷 土耳其
+  type: select
+  proxies:
+  - 🇹🇷 TR-01 · 814ms
+- name: 🇪🇪 爱沙尼亚
+  type: select
+  proxies:
+  - 🇪🇪 EE-01 · 950ms
+- name: 🇬🇧 英国
+  type: select
+  proxies:
+  - 🇬🇧 GB-01 · 838ms
 - name: 🇸🇨 塞舌尔
   type: select
   proxies:
-  - 🇸🇨 SC-01 · 1208ms
+  - 🇸🇨 SC-01 · 845ms
+  - 🇸🇨 SC-02 · 939ms
+  - 🇸🇨 SC-03 · 1086ms
+- name: 🇨🇦 加拿大
+  type: select
+  proxies:
+  - 🇨🇦 CA-01 · 932ms
+- name: 🇳🇱 荷兰
+  type: select
+  proxies:
+  - 🇳🇱 NL-01 · 932ms
+  - 🇳🇱 NL-02 · 943ms
+  - 🇳🇱 NL-03 · 965ms
+- name: 🇮🇹 意大利
+  type: select
+  proxies:
+  - 🇮🇹 IT-01 · 1143ms
 - name: PROXY
   type: select
   proxies:
   - AUTO
   - FALLBACK
   - DIRECT
-  - 🇮🇪 爱尔兰
-  - 🇩🇪 德国
+  - 🇸🇬 新加坡
   - 🌐 其他
+  - 🇩🇪 德国
   - 🇺🇸 美国
-  - 🇮🇹 意大利
   - 🇰🇷 韩国
+  - 🇵🇱 波兰
+  - 🇫🇷 法国
+  - 🇹🇷 土耳其
+  - 🇪🇪 爱沙尼亚
+  - 🇬🇧 英国
   - 🇸🇨 塞舌尔
-  - 🇮🇪 IE-01 · 666ms
-  - 🇩🇪 DE-01 · 606ms
-  - 🌐 其他-01 · 634ms
-  - 🇺🇸 US-01 · 726ms
-  - 🇮🇹 IT-01 · 854ms
-  - 🇩🇪 DE-02 · 718ms
-  - 🇰🇷 KR-01 · 724ms
-  - 🌐 其他-02 · 813ms
-  - 🇩🇪 DE-03 · 785ms
-  - 🇮🇹 IT-02 · 976ms
-  - 🌐 其他-03 · 975ms
-  - 🌐 其他-04 · 910ms
-  - 🇺🇸 US-02 · 1130ms
-  - 🌐 其他-05 · 907ms
-  - 🌐 其他-06 · 1025ms
-  - 🇩🇪 DE-04 · 1072ms
-  - 🌐 其他-07 · 954ms
-  - 🇸🇨 SC-01 · 1208ms
-  - 🇰🇷 KR-02 · 1082ms
-  - 🌐 其他-08 · 1094ms
+  - 🇨🇦 加拿大
+  - 🇳🇱 荷兰
+  - 🇮🇹 意大利
+  - 🇸🇬 SG-01 · 342ms
+  - 🇸🇬 SG-02 · 488ms
+  - 🌐 其他-01 · 689ms
+  - 🇩🇪 DE-01 · 674ms
+  - 🌐 其他-02 · 756ms
+  - 🇺🇸 US-01 · 702ms
+  - 🇰🇷 KR-01 · 670ms
+  - 🇵🇱 PL-01 · 714ms
+  - 🇫🇷 FR-01 · 727ms
+  - 🇹🇷 TR-01 · 814ms
+  - 🇫🇷 FR-02 · 811ms
+  - 🇪🇪 EE-01 · 950ms
+  - 🇬🇧 GB-01 · 838ms
+  - 🇵🇱 PL-02 · 864ms
+  - 🇰🇷 KR-02 · 832ms
+  - 🌐 其他-03 · 892ms
+  - 🇵🇱 PL-03 · 866ms
+  - 🇸🇨 SC-01 · 845ms
+  - 🌐 其他-04 · 875ms
+  - 🇸🇨 SC-02 · 939ms
+  - 🇨🇦 CA-01 · 932ms
+  - 🌐 其他-05 · 915ms
+  - 🇳🇱 NL-01 · 932ms
+  - 🇳🇱 NL-02 · 943ms
+  - 🇸🇨 SC-03 · 1086ms
+  - 🇳🇱 NL-03 · 965ms
+  - 🌐 其他-06 · 970ms
+  - 🇮🇹 IT-01 · 1143ms
+  - 🇫🇷 FR-03 · 1004ms
+  - 🇵🇱 PL-04 · 1014ms
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
